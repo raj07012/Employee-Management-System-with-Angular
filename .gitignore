@@ -1,0 +1,20 @@
+# Node modules - ye install hoti hain, push mat karo (bahut badi hoti hain)
+node_modules/
+
+# Build output
+dist/
+out-tsc/
+
+# Angular cache
+.angular/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files (sensitive info)
+src/environments/environment.prod.ts

@@ -1,0 +1,20 @@
+.table {
+  font-size: 15px;
+}
+
+td,
+th {
+  vertical-align: middle;
+  padding: 6px 4px !important;
+}
+
+th:last-child,
+td:last-child {
+  white-space: nowrap;
+  min-width: 110px;
+}
+
+.btn-sm {
+  font-size: 10px;
+  padding: 2px 6px;
+}
